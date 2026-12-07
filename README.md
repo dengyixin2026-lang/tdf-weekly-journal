@@ -8,14 +8,14 @@ This journal follows the Design Computation sessions from October 20 through the
 
 | Week | Class dates and course milestones | Focus |
 | --- | --- | --- |
-| [Week 1](week-01.md) | Oct 20 and 22 | Agent Studio and career advisor experiments |
-| [Week 2](week-02.md) | Oct 27 and 29 | System Cards and Formal Complaint Ghostwriter |
-| [Week 3](week-03.md) | Nov 3 and 5 | Google AI Studio baseline and interaction design |
-| [Week 4](week-04.md) | Nov 10 and 12 | GhostWriter and Mini-me testing, plus an introduction to computer vision |
-| [Week 5](week-05.md) | Nov 17 and 19 | Object detection, pose estimation, Teachable Machine, and Unity setup |
-| [Week 6](week-06.md) | Nov 24 and 26 | MediaPipe, Digiphant setup, and Thanksgiving break |
-| [Week 7](week-07.md) | Dec 1 and 3 | Digital twins and Digiphant final project preparation |
-| [Week 8](week-08.md) | Dec 8 and 10 · RRR week | Final project and submission notes |
+| [Week&nbsp;1](week-01.md) | Oct 20 and 22 | Agent Studio and career advisor experiments |
+| [Week&nbsp;2](week-02.md) | Oct 27 and 29 | System Cards and Formal Complaint Ghostwriter |
+| [Week&nbsp;3](week-03.md) | Nov 3 and 5 | Google AI Studio baseline and interaction design |
+| [Week&nbsp;4](week-04.md) | Nov 10 and 12 | GhostWriter and Mini-me testing, plus an introduction to computer vision |
+| [Week&nbsp;5](week-05.md) | Nov 17 and 19 | Object detection, pose estimation, Teachable Machine, and Unity setup |
+| [Week&nbsp;6](week-06.md) | Nov 24 and 26 | MediaPipe, Digiphant setup, and Thanksgiving break |
+| [Week&nbsp;7](week-07.md) | Dec 1 and 3 | Digital twins and Digiphant final project preparation |
+| [Week&nbsp;8](week-08.md) | Dec 8 and 10 · RRR week | Final project and submission notes |
 
 Week numbers follow this journal's October 20 start. November 26 was a campus holiday, and December 7–11 is designated Reading, Review, and Recitation (RRR) week. See the [UC Berkeley academic calendar](https://www.registrar.berkeley.edu/wp-content/uploads/UCB_AcademicCalendar_2026-27_a11y.pdf#page=1).
 
