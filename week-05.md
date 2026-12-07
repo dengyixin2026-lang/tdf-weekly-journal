@@ -33,10 +33,32 @@ The workshop covered installing Unity through Unity Hub, choosing a project name
 
 ### November 17 — Object Classifier Record
 
-Add my Teachable Machine share link and the Drive folder containing the exported model, training data, and data key. Record the classes, how I collected and organized the samples, and a test that showed what worked or what needed adjustment.
+I used objects I already had around me to collect examples for three classes in Teachable Machine. My classes were a pen, a phone, and sticky notes. The live preview shows the last two under their original labels, `Class 2` and `Class 3`.
+
+I tried each object in front of the webcam. In the frames below, the preview showed **Pen 99%**, **Class 2 (phone) 100%**, and **Class 3 (sticky notes) 100%**. I kept screenshots of the live tests. I do not have screenshots from the training stage.
+
+<p>
+  <img src="images/teachable-machine-object-pen.png" width="30%" alt="Pen webcam test showing Pen at 99 percent confidence">
+  <img src="images/teachable-machine-object-phone.png" width="30%" alt="Phone webcam test showing Class 2 at 100 percent confidence">
+  <img src="images/teachable-machine-object-sticky-notes.png" width="30%" alt="Sticky note webcam test showing Class 3 at 100 percent confidence">
+</p>
+
+*Left to right: pen, phone, and sticky notes in the live preview.*
 
 ### November 19 — Pose Classifier Record and Dataset Review
 
-Add my pose-model share link and the Drive folder containing the exported model, training data, and data key. Record the poses I chose, how I collected and stored examples, and what I learned from testing. Add any dataset or model changes I actually made after reviewing either classifier.
+For the pose model, I made an A shape with both hands above my head for `Class 2` and raised one hand for `Class 3`. For `Neutral`, I wanted to see whether the model would still recognize the class when I was turned away from the camera and my body was swaying.
 
-Each data key can use JSON, YAML, or TOML. It should name the classes, describe the source of the samples, and point to where the data is stored. Sample counts can help explain the dataset and its limitations.
+The preview showed **100%** for the A shape and the raised hand in the frames below. While I moved, the Neutral prediction was sometimes less reliable. When I turned to a particular angle, I saw the Neutral score reach **100%**, as shown in the third screenshot. That made me want to test more viewing angles and short sequences of movement before relying on the prediction. The percentages are the model's confidence for the captured frames. Overall accuracy would require a separate evaluation.
+
+<p>
+  <img src="images/teachable-machine-pose-a-shape.png" width="30%" alt="Both hands forming an A shape above the head, with Class 2 at 100 percent confidence">
+  <img src="images/teachable-machine-pose-raised-hand.png" width="30%" alt="One hand raised, with Class 3 at 100 percent confidence">
+  <img src="images/teachable-machine-pose-neutral.png" width="30%" alt="Turned partly away from the camera, with Neutral at 100 percent confidence at this angle">
+</p>
+
+*Left to right: A shape, raised hand, and Neutral at the observed angle.*
+
+### Submission files
+
+The share links for both models and the folders containing the exported models, training data, and data keys are still to be added. Each data key can use JSON, YAML, or TOML to name the classes, describe the source of the samples, and point to where the data is stored.
