@@ -11,23 +11,23 @@ This entry gathers the visual design and release evidence from the December 3 pr
 
 My part of the final project was the opening's visual design. I changed the composition from an overhead view with labels attached to world objects to a side view with the elephant visible behind a fixed row. I kept **New Game** at the center and used a darker frame edge so the title and control hint could stay readable as the background changed. The row also gave each lean direction a clear destination. [Original overhead layout and storyboard](week-07.md#from-an-overhead-menu-to-a-side-view-title-screen)
 
-![Side-view Digiphant title screen with a sleeping elephant, a dark vignette, and New Game selected](images/digiphant/v2-m2-side-menu.jpg)
+<a href="images/digiphant/v2-m2-side-menu.jpg"><img src="images/digiphant/v2-m2-side-menu.jpg" width="600" alt="Side-view Digiphant title screen with a sleeping elephant, a dark vignette, and New Game selected"></a>
 
 *M2, the side-view title frame the team used as the reference for the Unity import.* [Figma M2 frame](https://www.figma.com/design/eu1kmckyD5aVHB7OHXiCVv/Elephant?node-id=8-116) · [Hui's Unity connector screenshot](https://github.com/HuiLiu1209/desinv202-tdf-2026/blob/main/Computational_Design/Week_15/Dec_3/Src/dec3-figma-menu-connector.png)
 
 | **Alternate M2 frame** | **O2 · Side angle** | **O3 · Front angle** |
 | --- | --- | --- |
-| ![Alternate M2 title frame from the Figma canvas](images/digiphant/v2-m2-alternate.jpg) | ![The sleeping elephant from a second angle with the menu fixed in place](images/digiphant/v2-o2-orbit.jpg) | ![The front orbit angle with a rock and vegetation partly obscuring the elephant](images/digiphant/v2-o3-orbit.jpg) |
+| <a href="images/digiphant/v2-m2-alternate.jpg"><img src="images/digiphant/v2-m2-alternate.jpg" width="190" alt="Alternate M2 title frame from the Figma canvas"></a> | <a href="images/digiphant/v2-o2-orbit.jpg"><img src="images/digiphant/v2-o2-orbit.jpg" width="190" alt="The sleeping elephant from a second angle with the menu fixed in place"></a> | <a href="images/digiphant/v2-o3-orbit.jpg"><img src="images/digiphant/v2-o3-orbit.jpg" width="190" alt="The front orbit angle with a rock and vegetation partly obscuring the elephant"></a> |
 | **C · Confirming** | **K1 · Camera in motion** | **K2 · Handoff to gameplay** |
-| ![Side-view menu showing the New Game hold state](images/digiphant/v2-c-confirm.jpg) | ![Storyboard camera behind the elephant at 4.5 seconds](images/digiphant/v2-k1-crane.jpg) | ![Storyboard gameplay camera behind the standing elephant at 6 seconds](images/digiphant/v2-k2-handoff.jpg) |
+| <a href="images/digiphant/v2-c-confirm.jpg"><img src="images/digiphant/v2-c-confirm.jpg" width="190" alt="Side-view menu showing the New Game hold state"></a> | <a href="images/digiphant/v2-k1-crane.jpg"><img src="images/digiphant/v2-k1-crane.jpg" width="190" alt="Storyboard camera behind the elephant at 4.5 seconds"></a> | <a href="images/digiphant/v2-k2-handoff.jpg"><img src="images/digiphant/v2-k2-handoff.jpg" width="190" alt="Storyboard gameplay camera behind the standing elephant at 6 seconds"></a> |
 
 *M2, O2, and O3 preview the orbit using three angle samples. K1 and K2 reuse frames captured from the original overhead Unity sequence to show the intended timing and handoff.* [Full orbit storyboard](https://www.figma.com/design/eu1kmckyD5aVHB7OHXiCVv/Elephant?node-id=7-101)
 
-![V2 menu component showing normal, selected, and confirming states](images/digiphant/v2-menu-states.png)
+<a href="images/digiphant/v2-menu-states.png"><img src="images/digiphant/v2-menu-states.png" width="540" alt="V2 menu component showing normal, selected, and confirming states"></a>
 
 *The second component pass uses a thin outline for selection, then adds a lime outline and progress bar for confirmation. The team's Unity menu splits that bar when multiple players are present.*
 
-![Digiphant wordmark study comparing five cartoon-style typefaces](images/digiphant/v2-title-studies.png)
+<a href="images/digiphant/v2-title-studies.png"><img src="images/digiphant/v2-title-studies.png" width="600" alt="Digiphant wordmark study comparing five cartoon-style typefaces"></a>
 
 *Title experiments with Luckiest Guy, Titan One, Lilita One, Chewy, and Bubblegum Sans. The Unity integration uses Society for the title and Lilita One for supporting text.* [Unity import PR #32](https://github.com/unsure-team/Digiphant/pull/32)
 

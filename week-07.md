@@ -36,19 +36,19 @@ I worked on Digiphant with Zai Chen and Hui Liu on Team Unsure. My main contribu
 
 I started with an overhead view of the elephant asleep in the meadow. I anchored **Resume** to a boulder, **New Game** to the elephant, and **Exit** to a log. Leaning moved the highlight and shifted the camera slightly, so the nearby canopy moved faster across the screen than the ground. I made three menu states in Figma: normal, selected, and confirming. The hold bar gave the player time to see which option would be activated. Resume was a placeholder in my first prototype.
 
-![Overhead Digiphant menu with three labels tied to meadow objects](images/digiphant/v1-menu.jpg)
+<a href="images/digiphant/v1-menu.jpg"><img src="images/digiphant/v1-menu.jpg" width="600" alt="Overhead Digiphant menu with three labels tied to meadow objects"></a>
 
 *The 1920 × 1080 Figma layout uses an actual Unity render of the meadow. The pink outline marks the layout safe area.* [Figma layout](https://www.figma.com/design/eu1kmckyD5aVHB7OHXiCVv/Elephant?node-id=1-3)
 
-![Normal, selected, and confirming versions of the first menu component](images/digiphant/v1-menu-states.png)
+<a href="images/digiphant/v1-menu-states.png"><img src="images/digiphant/v1-menu-states.png" width="540" alt="Normal, selected, and confirming versions of the first menu component"></a>
 
 I used Claude Code to build a small Unity prototype of the six-second move before integrating it with the meadow. In the prototype, the elephant starts rising around 2.7 seconds, stands around 5.6 seconds, and the gameplay camera takes over at 6 seconds. We checked selection, parallax, and hold confirmation with keyboard input and simulated pose packets. An additive intro scene let me review the opening on the actual terrain with the existing elephant and camera. I used clean Unity renders without the menu labels as Figma storyboard backgrounds, which kept our framing and animation timing visible during design review.
 
 | **S0 · Idle framing** | **S0b · Hold to confirm** | **S1 · Camera starts descending** |
 | --- | --- | --- |
-| ![Overhead meadow and sleeping elephant in the first storyboard frame](images/digiphant/v1-s0-idle.jpg) | ![New Game confirmation with the overhead menu still visible](images/digiphant/v1-s0b-confirm.jpg) | ![At 1.5 seconds the camera descends and the menu is gone](images/digiphant/v1-s1-crane.jpg) |
+| <a href="images/digiphant/v1-s0-idle.jpg"><img src="images/digiphant/v1-s0-idle.jpg" width="190" alt="Overhead meadow and sleeping elephant in the first storyboard frame"></a> | <a href="images/digiphant/v1-s0b-confirm.jpg"><img src="images/digiphant/v1-s0b-confirm.jpg" width="190" alt="New Game confirmation with the overhead menu still visible"></a> | <a href="images/digiphant/v1-s1-crane.jpg"><img src="images/digiphant/v1-s1-crane.jpg" width="190" alt="At 1.5 seconds the camera descends and the menu is gone"></a> |
 | **S2 · Wake begins** | **S3 · Elephant rises** | **S4 · Gameplay camera takes over** |
-| ![At 2.7 seconds the camera is lower as the elephant starts to wake](images/digiphant/v1-s2-wake.jpg) | ![At 4.5 seconds the camera is near the ground and the elephant is getting up](images/digiphant/v1-s3-rise.jpg) | ![At 6 seconds the camera settles behind the standing elephant](images/digiphant/v1-s4-handoff.jpg) |
+| <a href="images/digiphant/v1-s2-wake.jpg"><img src="images/digiphant/v1-s2-wake.jpg" width="190" alt="At 2.7 seconds the camera is lower as the elephant starts to wake"></a> | <a href="images/digiphant/v1-s3-rise.jpg"><img src="images/digiphant/v1-s3-rise.jpg" width="190" alt="At 4.5 seconds the camera is near the ground and the elephant is getting up"></a> | <a href="images/digiphant/v1-s4-handoff.jpg"><img src="images/digiphant/v1-s4-handoff.jpg" width="190" alt="At 6 seconds the camera settles behind the standing elephant"></a> |
 
 [Figma storyboard](https://www.figma.com/design/eu1kmckyD5aVHB7OHXiCVv/Elephant?node-id=3-34)
 
