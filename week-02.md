@@ -1,6 +1,6 @@
 # Design Computation - Week 2 Weekly Journal
 
-[All Weeks](README.md) · [Week 1](week-01.md) · **Week 2** · [Week 3](week-03.md) · [Week 4](week-04.md)
+[All Weeks](README.md) · [Week 1](week-01.md) · **Week 2** · [Week 3](week-03.md) · [Week 4](week-04.md) · [Week 5](week-05.md) · [Week 6](week-06.md) · [Week 7](week-07.md) · [Week 8](week-08.md)
 
 - **Experiment:** Formal Complaint Ghostwriter
 - **Workshop:** Bodystorming and iterative agent design

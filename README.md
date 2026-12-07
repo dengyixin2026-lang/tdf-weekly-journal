@@ -1,12 +1,27 @@
-# TDF Weekly Journal
+# Technology Design Foundations — Design Computation Weekly Journal
 
-This repository collects four weekly journals for the Design Computation / Agent Studio course. Each page documents process notes, iteration evidence, testing, and reflection.
+UC Berkeley MDes · DESINV 202 · Fall 2026
 
-## Weekly Journals
+This journal follows the Design Computation sessions from October 20 through the final project period. Each weekly page brings together dated class notes, project evidence, and reflections as they are added.
 
-1. [Week 1 — Agent Studio Iterations](week-01.md)
-2. [Week 2 — Role Card and Formal Complaint Ghostwriter](week-02.md)
-3. [Week 3 — Letter Agent Baseline and Interaction Plan](week-03.md)
-4. [Week 4 — FormalFlow, Mini-me, Testing, and Deployment](week-04.md)
+## Quick Navigation
 
-Weeks 1–4 document the progression from initial agent experiments and Role Card development to structured iteration, peer testing, system mapping, and deployment.
+| Week | Class dates and course milestones | Focus |
+| --- | --- | --- |
+| [Week 1](week-01.md) | Oct 20 and 22 | Agent Studio and career advisor experiments |
+| [Week 2](week-02.md) | Oct 27 and 29 | System Cards and Formal Complaint Ghostwriter |
+| [Week 3](week-03.md) | Nov 3 and 5 | Google AI Studio baseline and interaction design |
+| [Week 4](week-04.md) | Nov 10 and 12 | GhostWriter and Mini-me testing, plus an introduction to computer vision |
+| [Week 5](week-05.md) | Nov 17 and 19 | Object detection, pose estimation, Teachable Machine, and Unity setup |
+| [Week 6](week-06.md) | Nov 24 and 26 | MediaPipe, Digiphant setup, and Thanksgiving break |
+| [Week 7](week-07.md) | Dec 1 and 3 | Digital twins and Digiphant final project preparation |
+| [Week 8](week-08.md) | Dec 8 and 10 · RRR week | Final project and submission notes |
+
+Week numbers follow this journal's October 20 start. November 26 was a campus holiday, and December 7–11 is designated Reading, Review, and Recitation (RRR) week. See the [UC Berkeley academic calendar](https://www.registrar.berkeley.edu/wp-content/uploads/UCB_AcademicCalendar_2026-27_a11y.pdf#page=1).
+
+## Projects and Evidence
+
+- [Week 1 experiments](week-01.md) links to the saved Agent Studio sessions and screenshots.
+- [Week 4 testing and deployment](week-04.md) brings together GhostWriter and Mini-me iterations, peer feedback, and system maps.
+- [GhostWriter](https://github.com/yi470/GhostWriter) and [Mini-me / In My Colors](https://github.com/yi470/Mini-me) have their own project repositories.
+- [Week 5](week-05.md), [Week 6](week-06.md), and [Week 7](week-07.md) include classroom notes and space for original project records. [Week 8](week-08.md) holds the final-project documentation slots.

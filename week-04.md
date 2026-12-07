@@ -1,6 +1,6 @@
 # Design Computation — Week 4 Weekly Journal
 
-[All Weeks](README.md) · [Week 1](week-01.md) · [Week 2](week-02.md) · [Week 3](week-03.md) · **Week 4**
+[All Weeks](README.md) · [Week 1](week-01.md) · [Week 2](week-02.md) · [Week 3](week-03.md) · **Week 4** · [Week 5](week-05.md) · [Week 6](week-06.md) · [Week 7](week-07.md) · [Week 8](week-08.md)
 
 - **Class meetings:** Tuesday, November 10 and Thursday, November 12, 2026
 - **Follow-up deployment check:** Friday, November 13, 2026
@@ -56,6 +56,14 @@ The summary was labeled **Pending Your Confirmation (Not Yet Verified)**. A lett
 *Iteration 2: the user can edit and confirm Situation, Impact, and Requested Resolution before drafting.*
 
 ## Thursday, November 12 — Revision and Evaluation
+
+### Class notes — Introduction to Seeing and Image Decoding
+
+The lecture moved from visual marks and spatial relationships to how computers represent images. One example followed a scene through a camera into RGB pixels, then compared two ways to extract meaning: dividing an image into patches and encoding them as visual embeddings, and using learned CNN filters to build feature maps from edges and textures up to parts and objects. The same visual features can support different tasks, such as classification, detection, segmentation, or pose estimation.
+
+The image-decoding workshop connected those ideas to grayscale, contrast, edge detection, and contours. The deck also introduced the coding workspace tutorial and the associated Open Your Eyes project. The FormalFlow and Mini-me sections below continue the project record for this week.
+
+*Course source: DesComp 6, PDF pp. 5–9 and 16–37. The deck export and weekly date reference place the workspace material with November 12.*
 
 ### Iteration 3 — Ambiguous revision request
 
