@@ -3,7 +3,7 @@
 [All Weeks](README.md) · [Week 1](week-01.md) · [Week 2](week-02.md) · [Week 3](week-03.md) · [Week 4](week-04.md) · **Week 5** · [Week 6](week-06.md) · [Week 7](week-07.md) · [Week 8](week-08.md)
 
 - **Class dates:** Tuesday, November 17 and Thursday, November 19, 2026
-- **Focus:** Computer vision, Teachable Machine, and virtual environments
+- **Focus:** AI coding workspace setup, computer vision, Teachable Machine, and virtual environments
 
 ## Tuesday, November 17 — Object Detection and Pose Estimation
 
@@ -11,7 +11,19 @@
 
 The class compared two ways of describing what is in an image. An object detector predicts a class, a bounding box, and a confidence score for each candidate object. Confidence filtering removes weak candidates, and non-maximum suppression reduces duplicate boxes for the same object. Pose estimation predicts named landmarks such as shoulders, hips, and wrists, then connects them into a skeleton. Those outputs also change what a dataset needs to record: object-detection examples can use class labels and boxes, while pose-estimation examples can include joint coordinates and visibility.
 
-The slides also returned to the [November 12 coding workspace exercise](week-04.md#ai-coding-workspace-setup). The journal prompt asks which agents were set up, whether they apply globally or to a single project, what permissions they have, and why each role was chosen.
+### AI Coding Workspace Setup
+
+The November 17 journal prompt asks which agents were set up, where they apply, what permissions they have, and why each role was chosen.
+
+The [course workspace tutorial](https://github.com/kommanderpi/OYE) sets up one `Projects` folder in the home directory with three project folders: `TM_PE` for pose classification, `TM_OD` for the object-vision project, and `Digital Twin` for the Unity work. Open `Projects` in VS Code and save it as a `.code-workspace` file so the same workspace can be reopened.
+
+The Codex option uses `Projects/AGENTS.md` to describe how Explorer, Builder, Reviewer, and Documenter work together. The Codex `config.toml` and role-specific `.toml` files define the agents and their settings. The roles cover exploration, implementation, checking, and documentation.
+
+![VS Code Projects workspace showing TM_PE, TM_OD, Digital Twin, AGENTS.md, and four Codex role files](images/ai-coding-workspace-vscode.jpg)
+
+*Follow-up evidence, December 6, 2026. The VS Code screenshot shows the saved workspace, the three project folders, and the Explorer, Builder, Reviewer, and Documenter configurations. The roles are scoped to this workspace. The configuration files passed format checks, and running the four-role workflow remains a separate test.*
+
+*Course source: DesComp 6, PDF pp. 36–37 and the linked OYE tutorial. DesComp 7, PDF pp. 3–4, gives the journal prompt.*
 
 ### Assignment brief — Teachable Machine
 

@@ -61,23 +61,9 @@ The summary was labeled **Pending Your Confirmation (Not Yet Verified)**. A lett
 
 The lecture moved from visual marks and spatial relationships to how computers represent images. One example followed a scene through a camera into RGB pixels, then compared two ways to extract meaning: dividing an image into patches and encoding them as visual embeddings, and using learned CNN filters to build feature maps from edges and textures up to parts and objects. The same visual features can support different tasks, such as classification, detection, segmentation, or pose estimation.
 
-The image-decoding workshop connected those ideas to grayscale, contrast, edge detection, and contours. The deck also introduced the coding workspace tutorial and the associated Open Your Eyes project. The FormalFlow and Mini-me sections below continue the project record for this week.
+The image-decoding workshop connected those ideas to grayscale, contrast, edge detection, and contours. The FormalFlow and Mini-me sections below continue the project record for this week.
 
-*Course source: DesComp 6, PDF pp. 5–9 and 16–37. The deck export and weekly date reference place the workspace material with November 12.*
-
-### AI Coding Workspace Setup
-
-The [course workspace tutorial](https://github.com/kommanderpi/OYE) sets up one `Projects` folder in the home directory with three project folders: `TM_PE` for pose classification, `TM_OD` for the object-vision project, and `Digital Twin` for the Unity work. Open `Projects` in VS Code and save it as a `.code-workspace` file so the same workspace can be reopened.
-
-The Codex option uses `Projects/AGENTS.md` to describe how Explorer, Builder, Reviewer, and Documenter work together. The Codex `config.toml` and role-specific `.toml` files define the agents and their settings. The roles cover exploration, implementation, checking, and documentation.
-
-![VS Code Projects workspace showing TM_PE, TM_OD, Digital Twin, AGENTS.md, and four Codex role files](images/ai-coding-workspace-vscode.jpg)
-
-*Follow-up evidence, December 6, 2026. The VS Code screenshot shows the saved workspace, the three project folders, and the Explorer, Builder, Reviewer, and Documenter configurations. The roles are scoped to this workspace. The configuration files passed format checks, and running the four-role workflow remains a separate test.*
-
-The [November 17 class](week-05.md#tuesday-november-17--object-detection-and-pose-estimation) revisits role choices, scope, and permissions.
-
-*Course source: DesComp 6, PDF pp. 36–37 and the linked OYE tutorial. DesComp 7, PDF pp. 3–4, gives the journal prompt.*
+*Course source: DesComp 6, PDF pp. 5–9 and 16–35.*
 
 ### Iteration 3 — Ambiguous revision request
 
