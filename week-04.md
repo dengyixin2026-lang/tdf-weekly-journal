@@ -71,7 +71,11 @@ The [course workspace tutorial](https://github.com/kommanderpi/OYE) sets up one 
 
 The Codex option uses `Projects/AGENTS.md` to describe how Explorer, Builder, Reviewer, and Documenter work together. The Codex `config.toml` and role-specific `.toml` files define the agents and their settings. The roles cover exploration, implementation, checking, and documentation.
 
-For my journal record, I will add a screenshot of the workspace, the roles I actually configured, where they apply (global or project-specific), what permissions they have, and why I chose them. The [November 17 class](week-05.md#tuesday-november-17--object-detection-and-pose-estimation) revisits those questions.
+![VS Code Projects workspace showing TM_PE, TM_OD, Digital Twin, AGENTS.md, and four Codex role files](images/ai-coding-workspace-vscode.jpg)
+
+*Follow-up evidence, December 6, 2026. The VS Code screenshot shows the saved workspace, the three project folders, and the Explorer, Builder, Reviewer, and Documenter configurations. The roles are scoped to this workspace. The configuration files passed format checks, and running the four-role workflow remains a separate test.*
+
+The [November 17 class](week-05.md#tuesday-november-17--object-detection-and-pose-estimation) revisits role choices, scope, and permissions.
 
 *Course source: DesComp 6, PDF pp. 36–37 and the linked OYE tutorial. DesComp 7, PDF pp. 3–4, gives the journal prompt.*
 
