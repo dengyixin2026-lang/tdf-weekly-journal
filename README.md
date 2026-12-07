@@ -1,4 +1,4 @@
-# Technology Design Foundations — Design Computation Weekly Journal
+# TDF Weekly Journal
 
 UC Berkeley MDes · DESINV 202 · Fall 2026
 
