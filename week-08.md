@@ -11,9 +11,15 @@ This entry gathers the visual design and release evidence from the December 3 pr
 
 My part of the final project was the opening's visual design. I changed the composition from an overhead view with labels attached to world objects to a side view with the elephant visible behind a fixed row. I kept **New Game** at the center and used a darker frame edge so the title and control hint could stay readable as the background changed. The row also gave each lean direction a clear destination. [Original overhead layout and storyboard](week-07.md#from-an-overhead-menu-to-a-side-view-title-screen)
 
-<a href="images/digiphant/v2-m2-side-menu.jpg"><img src="images/digiphant/v2-m2-side-menu.jpg" width="600" alt="Side-view Digiphant title screen with a sleeping elephant, a dark vignette, and New Game selected"></a>
+### From Figma to Unity
 
-*M2, the side-view title frame the team used as the reference for the Unity import.* [Figma M2 frame](https://www.figma.com/design/eu1kmckyD5aVHB7OHXiCVv/Elephant?node-id=8-116) · [Hui's Unity connector screenshot](https://github.com/HuiLiu1209/desinv202-tdf-2026/blob/main/Computational_Design/Week_15/Dec_3/Src/dec3-figma-menu-connector.png)
+| **Figma · M2 design** | **Unity · Meadow Summer at 0:47** |
+| --- | --- |
+| <a href="images/digiphant/v2-m2-side-menu.jpg"><img src="images/digiphant/v2-m2-side-menu.jpg" width="300" alt="Figma M2 side-view title screen with New Game selected"></a> | <a href="images/digiphant/meadow-summer-unity-confirm.jpg"><img src="images/digiphant/meadow-summer-unity-confirm.jpg" width="300" alt="Unity Game view from the team demo with segmented confirmation beneath New Game"></a> |
+
+The Unity version kept the large title, side view, and fixed menu row from M2. The team split my single hold bar into three segments for the performance, so each person could see their part of the confirmation filling. A tree crosses the elephant in the runtime shot, but the title and selection stay in the same place. The frame on the right is cropped to the Unity Game view from the team video. [Figma M2 frame](https://www.figma.com/design/eu1kmckyD5aVHB7OHXiCVv/Elephant?node-id=8-116) · [Hui's Unity connector screenshot](https://github.com/HuiLiu1209/desinv202-tdf-2026/blob/main/Computational_Design/Week_15/Dec_3/Src/dec3-figma-menu-connector.png) · [Team demo at 0:47](https://drive.google.com/file/d/1urYa1zRX-lWOzc4KUDqx_fW31MWtQRTV/view?t=47)
+
+### Orbit and typography studies
 
 | **Alternate M2 frame** | **O2 · Side angle** | **O3 · Front angle** |
 | --- | --- | --- |
