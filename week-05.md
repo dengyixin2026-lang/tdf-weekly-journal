@@ -11,7 +11,7 @@
 
 The class compared two ways of describing what is in an image. An object detector predicts a class, a bounding box, and a confidence score for each candidate object. Confidence filtering removes weak candidates, and non-maximum suppression reduces duplicate boxes for the same object. Pose estimation predicts named landmarks such as shoulders, hips, and wrists, then connects them into a skeleton. Those outputs also change what a dataset needs to record: object-detection examples can use class labels and boxes, while pose-estimation examples can include joint coordinates and visibility.
 
-The slides also returned to the coding workspace exercise. The journal prompt asks which agents were set up, whether they apply globally or to a single project, what permissions they have, and why each role was chosen.
+The slides also returned to the [November 12 coding workspace exercise](week-04.md#ai-coding-workspace-setup). The journal prompt asks which agents were set up, whether they apply globally or to a single project, what permissions they have, and why each role was chosen.
 
 ### Assignment brief — Teachable Machine
 
@@ -31,5 +31,12 @@ The workshop covered installing Unity through Unity Hub, choosing a project name
 
 ## My project notes
 
-- **Workspace setup:** Add my agent roles, permissions, and setup evidence.
-- **Object and pose classifiers:** Add my model links, dataset and data-key links, test examples, and what I changed after reviewing the results.
+### November 17 — Object Classifier Record
+
+Add my Teachable Machine share link and the Drive folder containing the exported model, training data, and data key. Record the classes, how I collected and organized the samples, and a test that showed what worked or what needed adjustment.
+
+### November 19 — Pose Classifier Record and Dataset Review
+
+Add my pose-model share link and the Drive folder containing the exported model, training data, and data key. Record the poses I chose, how I collected and stored examples, and what I learned from testing. Add any dataset or model changes I actually made after reviewing either classifier.
+
+Each data key can use JSON, YAML, or TOML. It should name the classes, describe the source of the samples, and point to where the data is stored. Sample counts can help explain the dataset and its limitations.

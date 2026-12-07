@@ -28,6 +28,6 @@ The deck closes with Digiphant final-project triage and presentation preparation
 
 ## My project notes
 
-- **Contribution:** Add my role and the part of the prototype I worked on.
-- **Prototype and demo:** Add my screenshots, project or video link, and a walkthrough of one interaction.
-- **Evaluation:** Add what actually happened in the test or presentation and what I would change.
+- **December 1 development:** Add my role, the part of the prototype I worked on, and the project files or screenshots that show it. The [Week 6 entry](week-06.md#my-project-notes) holds the initial setup.
+- **December 3 final presentation:** Add the demo or video link and walk through one interaction from the tracked movement to the elephant's response in Unity.
+- **Evaluation:** Add what actually happened in testing or during the presentation and what I would change.

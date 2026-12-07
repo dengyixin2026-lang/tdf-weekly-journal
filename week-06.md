@@ -24,5 +24,6 @@ November 26 was a [UC Berkeley academic holiday](https://www.registrar.berkeley.
 
 ## My project notes
 
-- **Unity setup:** Add my team and project links, setup screenshots, and the controls we tried.
-- **Interaction tests:** Add a recorded signal, how we mapped it to a Unity action, and any tracking issues or changes we observed.
+- **November 24 setup:** Add my team and Unity project links, setup screenshots, and the first controls we tried with the course starter.
+- **Interaction tests:** Add a recorded signal, how we mapped it to a Unity action, and any tracking issues or changes we observed. Record November 26 work here if it happened over the break.
+- **Next:** Continue with the prototype development and final presentation record in [Week 7](week-07.md#my-project-notes).

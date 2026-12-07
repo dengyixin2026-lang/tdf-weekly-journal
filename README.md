@@ -24,4 +24,6 @@ Week numbers follow this journal's October 20 start. November 26 was a campus ho
 - [Week 1 experiments](week-01.md) links to the saved Agent Studio sessions and screenshots.
 - [Week 4 testing and deployment](week-04.md) brings together GhostWriter and Mini-me iterations, peer feedback, and system maps.
 - [GhostWriter](https://github.com/yi470/GhostWriter) and [Mini-me / In My Colors](https://github.com/yi470/Mini-me) have their own project repositories.
-- [Week 5](week-05.md), [Week 6](week-06.md), and [Week 7](week-07.md) include classroom notes and space for original project records. [Week 8](week-08.md) holds the final-project documentation slots.
+- [AI coding workspace](week-04.md#ai-coding-workspace-setup) covers the November 12 setup tutorial and what to document.
+- [Teachable Machine](week-05.md#my-project-notes) has entries for the object and pose classifiers, including model and dataset links.
+- [Digiphant setup](week-06.md#my-project-notes) and [Digiphant development and presentation](week-07.md#my-project-notes) track the Unity project from setup through the last class. [Week 8](week-08.md) holds post-class submission notes.

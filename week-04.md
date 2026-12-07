@@ -65,6 +65,16 @@ The image-decoding workshop connected those ideas to grayscale, contrast, edge d
 
 *Course source: DesComp 6, PDF pp. 5–9 and 16–37. The deck export and weekly date reference place the workspace material with November 12.*
 
+### AI Coding Workspace Setup
+
+The [course workspace tutorial](https://github.com/kommanderpi/OYE) sets up one `Projects` folder in the home directory with three project folders: `TM_PE` for pose classification, `TM_OD` for the object-vision project, and `Digital Twin` for the Unity work. Open `Projects` in VS Code and save it as a `.code-workspace` file so the same workspace can be reopened.
+
+The Codex option uses `Projects/AGENTS.md` to describe how Explorer, Builder, Reviewer, and Documenter work together. The Codex `config.toml` and role-specific `.toml` files define the agents and their settings. The roles cover exploration, implementation, checking, and documentation.
+
+For my journal record, I will add a screenshot of the workspace, the roles I actually configured, where they apply (global or project-specific), what permissions they have, and why I chose them. The [November 17 class](week-05.md#tuesday-november-17--object-detection-and-pose-estimation) revisits those questions.
+
+*Course source: DesComp 6, PDF pp. 36–37 and the linked OYE tutorial. DesComp 7, PDF pp. 3–4, gives the journal prompt.*
+
 ### Iteration 3 — Ambiguous revision request
 
 I tested:
