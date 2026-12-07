@@ -65,4 +65,6 @@ The preview showed **100%** for the A shape and the raised hand in the frames be
 
 ### Submission files
 
-Both entries link to the hosted model, the exported ZIP, and a data key. Each ZIP contains the model structure, weights, and metadata. The original training samples have not been located, so the data keys record the class labels and collection notes I can confirm. Sample counts and storage locations remain unverified. The screenshots above record live testing.
+Both classifiers include a Teachable Machine share link, an exported model ZIP, a data key, and live-test screenshots. Each ZIP contains the model structure, weights, and metadata.
+
+**Original training data:** The original samples for both classifiers have not been located and are missing from this submission. The data keys record the class labels and collection details I can confirm. The original sample counts and storage locations remain unknown.
