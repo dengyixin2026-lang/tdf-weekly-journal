@@ -51,11 +51,7 @@ I used objects I already had around me to collect examples for three classes in 
 
 I tried each object in front of the webcam. In the frames below, the preview showed **Pen 99%**, **Class 2 (phone) 100%**, and **Class 3 (sticky notes) 100%**. I kept screenshots of the live tests. I do not have screenshots from the training stage.
 
-<p>
-  <img src="images/teachable-machine-object-pen.png" width="30%" alt="Pen webcam test showing Pen at 99 percent confidence">
-  <img src="images/teachable-machine-object-phone.png" width="30%" alt="Phone webcam test showing Class 2 at 100 percent confidence">
-  <img src="images/teachable-machine-object-sticky-notes.png" width="30%" alt="Sticky note webcam test showing Class 3 at 100 percent confidence">
-</p>
+![Three aligned Teachable Machine webcam previews: Pen at 99%, Class 2 (phone) at 100%, and Class 3 (sticky notes) at 100%](images/teachable-machine-object-gallery.png)
 
 *Left to right: pen, phone, and sticky notes in the live preview.*
 
