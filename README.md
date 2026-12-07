@@ -14,8 +14,8 @@ This journal follows the Design Computation sessions from October 20 through the
 | [Week&nbsp;4](week-04.md) | Nov 10 and 12 | GhostWriter and Mini-me testing, plus an introduction to computer vision |
 | [Week&nbsp;5](week-05.md) | Nov 17 and 19 | Object detection, pose estimation, Teachable Machine, and Unity setup |
 | [Week&nbsp;6](week-06.md) | Nov 24 and 26 | MediaPipe, Digiphant setup, and Thanksgiving break |
-| [Week&nbsp;7](week-07.md) | Dec 1 and 3 | Digital twins and Digiphant final project preparation |
-| [Week&nbsp;8](week-08.md) | Dec 8 and 10 · RRR week | Final project and submission notes |
+| [Week&nbsp;7](week-07.md) | Dec 1 and 3 (last class) | Digital twins and Digiphant final project preparation |
+| [Week&nbsp;8](week-08.md) | Dec 7–11 · RRR week | Post-class final project and submission notes |
 
 Week numbers follow this journal's October 20 start. November 26 was a campus holiday, and December 7–11 is designated Reading, Review, and Recitation (RRR) week. See the [UC Berkeley academic calendar](https://www.registrar.berkeley.edu/wp-content/uploads/UCB_AcademicCalendar_2026-27_a11y.pdf#page=1).
 

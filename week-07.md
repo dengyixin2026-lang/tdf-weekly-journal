@@ -3,6 +3,7 @@
 [All Weeks](README.md) · [Week 1](week-01.md) · [Week 2](week-02.md) · [Week 3](week-03.md) · [Week 4](week-04.md) · [Week 5](week-05.md) · [Week 6](week-06.md) · **Week 7** · [Week 8](week-08.md)
 
 - **Class dates:** Tuesday, December 1 and Thursday, December 3, 2026
+- **Last class:** Thursday, December 3, 2026
 - **Focus:** Digital twins and the Digiphant final project
 
 *The digital-twin deck groups the lecture examples and final-project preparation without printing a date for each part. The two dated sections organize this week's notes.*
@@ -17,7 +18,7 @@ The elephant example gave a more concrete workflow. A camera captures movement, 
 
 *Course source: DesComp 10, PDF pp. 3–18 and 25–29.*
 
-## Thursday, December 3 — Digiphant Final Project Notes
+## Thursday, December 3 — Last Class and Digiphant Final Project Notes
 
 ### Course context
 
