@@ -63,11 +63,7 @@ For the pose model, I made an A shape with both hands above my head for `Class 2
 
 The preview showed **100%** for the A shape and the raised hand in the frames below. While I moved, the Neutral prediction was sometimes less reliable. When I turned to a particular angle, I saw the Neutral score reach **100%**, as shown in the third screenshot. That made me want to test more viewing angles and short sequences of movement before relying on the prediction. The percentages are the model's confidence for the captured frames. Overall accuracy would require a separate evaluation.
 
-<p>
-  <img src="images/teachable-machine-pose-a-shape.png" width="30%" alt="Both hands forming an A shape above the head, with Class 2 at 100 percent confidence">
-  <img src="images/teachable-machine-pose-raised-hand.png" width="30%" alt="One hand raised, with Class 3 at 100 percent confidence">
-  <img src="images/teachable-machine-pose-neutral.png" width="30%" alt="Turned partly away from the camera, with Neutral at 100 percent confidence at this angle">
-</p>
+![Three aligned Teachable Machine pose previews: Class 2 (A shape), Class 3 (raised hand), and Neutral (turned partly away), each at 100% confidence in the captured frame](images/teachable-machine-pose-gallery.png)
 
 *Left to right: A shape, raised hand, and Neutral at the observed angle.*
 
