@@ -20,10 +20,22 @@ The in-class exercise called for teams of three to create a named Universal 3D p
 
 ## Thursday, November 26 — Thanksgiving Break
 
-November 26 was a [UC Berkeley academic holiday](https://www.registrar.berkeley.edu/wp-content/uploads/UCB_AcademicCalendar_2026-27_a11y.pdf#page=1). This date is available for independent project notes and screenshots from the break.
+November 26 was a [UC Berkeley academic holiday](https://www.registrar.berkeley.edu/wp-content/uploads/UCB_AcademicCalendar_2026-27_a11y.pdf#page=1).
 
 ## My project notes
 
-- **November 24 setup:** Add my team and Unity project links, setup screenshots, and the first controls we tried with the course starter.
-- **Interaction tests:** Add a recorded signal, how we mapped it to a Unity action, and any tracking issues or changes we observed. Record November 26 work here if it happened over the break.
-- **Next:** Continue with the prototype development and final presentation record in [Week 7](week-07.md#my-project-notes).
+### Monday, November 23 — Testing the opening with a gray-box scene
+
+I worked with Zai Chen and Hui Liu on Team Unsure. My part was the opening. I wanted the first gesture to wake the elephant, with the camera moving into the player's view while it got to its feet. I used a gray-box Unity scene to check that timing and see whether the first menu could work with body input. A lean changed the highlighted option, while a held hand raise filled the confirmation bar. We tested the first prototype with keyboard input and simulated pose packets. Those tests showed the state change and camera movement, while live group tracking still needed a separate test. [Team Unity project](https://github.com/unsure-team/Digiphant)
+
+| **Overhead menu** | **Follow view at 6 seconds** |
+| --- | --- |
+| <a href="images/digiphant/graybox-menu.jpg"><img src="images/digiphant/graybox-menu.jpg" width="290" alt="Gray-box Unity scene with a sleeping elephant and three overhead menu options"></a> | <a href="images/digiphant/graybox-handoff.jpg"><img src="images/digiphant/graybox-handoff.jpg" width="290" alt="Gray-box Unity follow camera behind the standing elephant at six seconds"></a> |
+
+An editor-mode preview showed the legs in the wrong position. Checking the complete sequence in Play Mode let me judge whether the elephant was standing at the camera handoff. After the gray-box run, I moved the same idea into a separate intro scene that loaded the team's meadow. I used screenshots from Unity to draw the storyboard in Figma, so the backgrounds showed where the rocks, trees, and elephant actually were. [Overhead storyboard](https://www.figma.com/design/eu1kmckyD5aVHB7OHXiCVv/Elephant?node-id=3-34)
+
+### Tuesday, November 24 — What the Meadow Summer merge changed
+
+Meadow Summer gave the elephant a marked route with three goals: eat mushrooms, drink at the pond, and reach the old statue. The team added a minimap and a screen-edge pointer for targets outside the camera view. The route gave me a clearer endpoint for the opening. After the menu faded, the camera needed to show where players could go next as well as keeping the elephant in view. [Meadow Summer PR #38](https://github.com/unsure-team/Digiphant/pull/38) · [Merge to main #39](https://github.com/unsure-team/Digiphant/pull/39)
+
+The team also checked the obstacle and camera behavior in the actual meadow. Trees could block the elephant, and collision recovery could briefly change the heading as the elephant found a way around. Looking back at my orbit study, I ran into a similar visibility problem when the camera moved around the scene. I kept the menu in a fixed row so players would still know where to look while the background view changed. [Menu design and presentation in Week 7](week-07.md#my-project-notes)

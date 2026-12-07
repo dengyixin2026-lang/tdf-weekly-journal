@@ -28,13 +28,19 @@ The deck closes with Digiphant final-project triage and presentation preparation
 
 ## My project notes
 
+### Tuesday, December 1 — The standalone build and the three-person menu
+
+Once the team made a standalone macOS build of Meadow Summer, the game could start without Unity Hub. The build bundled the camera helper and tracking models. The team verified that the app launched and that the helper could run its help command. Live tracking on a clean machine was still an open check in the PR. That distinction mattered for presentation prep: a successful launch gets everyone to the title screen, and the group still has to get through calibration and confirmation. [Standalone build PR #47](https://github.com/unsure-team/Digiphant/pull/47)
+
+The three-person menu changed how I thought about the progress bar I had drawn in Figma. The original bar told one person how long to hold. The team version showed whose gesture was registering and whose body the camera had lost. In the team's simulated test, the menu stayed open when the third player was missing and confirmed when all three hands were held. I wanted someone looking at the game screen to be able to tell whether to keep holding their hand up or move back into view. [Three-person menu and tests in PR #45](https://github.com/unsure-team/Digiphant/pull/45)
+
 ### My role in Digiphant
 
 I worked on Digiphant with Zai Chen and Hui Liu on Team Unsure. My main contribution was the opening's visual design: how we frame the sleeping elephant, where the menu sits, how the interface shows selection and confirmation, and how the camera moves into gameplay. I built the visual sequence around one moment I wanted the audience to understand immediately. When the players raise their hands together, the elephant wakes up.
 
 ### From an overhead menu to a side-view title screen
 
-I started with an overhead view of the elephant asleep in the meadow. I anchored **Resume** to a boulder, **New Game** to the elephant, and **Exit** to a log. Leaning moved the highlight and shifted the camera slightly, so the nearby canopy moved faster across the screen than the ground. I made three menu states in Figma: normal, selected, and confirming. The hold bar gave the player time to see which option would be activated. Resume was a placeholder in my first prototype.
+In the prototype leading up to the presentation, I started with an overhead view of the elephant asleep in the meadow. I anchored **Resume** to a boulder, **New Game** to the elephant, and **Exit** to a log. Leaning moved the highlight and shifted the camera slightly, so the nearby canopy moved faster across the screen than the ground. I made three menu states in Figma: normal, selected, and confirming. The hold bar gave the player time to see which option would be activated. Resume was a placeholder in my first prototype.
 
 <a href="images/digiphant/v1-menu.jpg"><img src="images/digiphant/v1-menu.jpg" width="600" alt="Overhead Digiphant menu with three labels tied to meadow objects"></a>
 
@@ -109,4 +115,4 @@ flowchart TD
     class menu,select,confirm,retry,wake,view visual
 ```
 
-[Final setup and controls](https://github.com/unsure-team/Digiphant/blob/main/DIGIPHANT_SETUP.md) · [Three-person control PR #45](https://github.com/unsure-team/Digiphant/pull/45)
+[Final setup and controls](https://github.com/unsure-team/Digiphant/blob/main/DIGIPHANT_SETUP.md) · [Three-person control PR #45](https://github.com/unsure-team/Digiphant/pull/45) · [Detailed confirmation flow in Week 8](week-08.md#how-three-hands-start-the-game)
