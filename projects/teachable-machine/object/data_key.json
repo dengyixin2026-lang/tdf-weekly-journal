@@ -1,0 +1,19 @@
+{
+  "project": "Everyday Object Classifier",
+  "tool": "Google Teachable Machine",
+  "model_type": "image classification",
+  "model_share_url": "https://teachablemachine.withgoogle.com/models/HhRLUas6z/",
+  "model_export": "Object.zip",
+  "training_data": {
+    "collection_notes": "I gathered examples using everyday objects around me.",
+    "original_files_status": "Original training files have not been located in the saved project materials.",
+    "storage_location": null,
+    "sample_count": null,
+    "classes": [
+      { "model_label": "Pen", "meaning": "Pen", "sample_count": null },
+      { "model_label": "Class 2", "meaning": "Phone", "sample_count": null },
+      { "model_label": "Class 3", "meaning": "Sticky notes", "sample_count": null }
+    ]
+  },
+  "evidence_note": "Week 5 contains screenshots of live webcam predictions. These are test evidence. Null values identify details that could not be verified."
+}

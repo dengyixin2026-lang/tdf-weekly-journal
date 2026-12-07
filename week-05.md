@@ -33,6 +33,8 @@ The workshop covered installing Unity through Unity Hub, choosing a project name
 
 ### November 17 — Object Classifier Record
 
+[Open the object model](https://teachablemachine.withgoogle.com/models/HhRLUas6z/) · [Download Object.zip](projects/teachable-machine/object/Object.zip?raw=true) · [Object data key](projects/teachable-machine/object/data_key.json)
+
 I used objects I already had around me to collect examples for three classes in Teachable Machine. My classes were a pen, a phone, and sticky notes. The live preview shows the last two under their original labels, `Class 2` and `Class 3`.
 
 I tried each object in front of the webcam. In the frames below, the preview showed **Pen 99%**, **Class 2 (phone) 100%**, and **Class 3 (sticky notes) 100%**. I kept screenshots of the live tests. I do not have screenshots from the training stage.
@@ -46,6 +48,8 @@ I tried each object in front of the webcam. In the frames below, the preview sho
 *Left to right: pen, phone, and sticky notes in the live preview.*
 
 ### November 19 — Pose Classifier Record and Dataset Review
+
+[Open the pose model](https://teachablemachine.withgoogle.com/models/NWsbMCbRh/) · [Download Pose.zip](projects/teachable-machine/pose/Pose.zip?raw=true) · [Pose data key](projects/teachable-machine/pose/data_key.json)
 
 For the pose model, I made an A shape with both hands above my head for `Class 2` and raised one hand for `Class 3`. For `Neutral`, I wanted to see whether the model would still recognize the class when I was turned away from the camera and my body was swaying.
 
@@ -61,4 +65,4 @@ The preview showed **100%** for the A shape and the raised hand in the frames be
 
 ### Submission files
 
-The share links for both models and the folders containing the exported models, training data, and data keys are still to be added. Each data key can use JSON, YAML, or TOML to name the classes, describe the source of the samples, and point to where the data is stored.
+Both entries link to the hosted model, the exported ZIP, and a data key. Each ZIP contains the model structure, weights, and metadata. The original training samples have not been located, so the data keys record the class labels and collection notes I can confirm. Sample counts and storage locations remain unverified. The screenshots above record live testing.

@@ -1,0 +1,19 @@
+{
+  "project": "Webcam Pose Classifier",
+  "tool": "Google Teachable Machine",
+  "model_type": "pose classification",
+  "model_share_url": "https://teachablemachine.withgoogle.com/models/NWsbMCbRh/",
+  "model_export": "Pose.zip",
+  "training_data": {
+    "collection_notes": "I recorded pose examples of myself. For Neutral, I explored turning away from the camera while swaying.",
+    "original_files_status": "Original training files have not been located in the saved project materials.",
+    "storage_location": null,
+    "sample_count": null,
+    "classes": [
+      { "model_label": "Neutral", "meaning": "Neutral", "sample_count": null },
+      { "model_label": "Class 2", "meaning": "Both hands form an A shape above the head", "sample_count": null },
+      { "model_label": "Class 3", "meaning": "Raise one hand", "sample_count": null }
+    ]
+  },
+  "evidence_note": "Week 5 contains screenshots of live webcam predictions. These are test evidence. Null values identify details that could not be verified."
+}
