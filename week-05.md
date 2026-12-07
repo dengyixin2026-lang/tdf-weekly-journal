@@ -51,7 +51,9 @@ I used objects I already had around me to collect examples for three classes in 
 
 I tried each object in front of the webcam. In the frames below, the preview showed **Pen 99%**, **Class 2 (phone) 100%**, and **Class 3 (sticky notes) 100%**. I kept screenshots of the live tests. I do not have screenshots from the training stage.
 
-![Three aligned Teachable Machine webcam previews: Pen at 99%, Class 2 (phone) at 100%, and Class 3 (sticky notes) at 100%](images/teachable-machine-object-gallery.png)
+<p align="center">
+  <img src="images/teachable-machine-object-gallery.png" width="78%" alt="Three aligned Teachable Machine webcam previews: Pen at 99%, Class 2 (phone) at 100%, and Class 3 (sticky notes) at 100%">
+</p>
 
 *Left to right: pen, phone, and sticky notes in the live preview.*
 
@@ -63,7 +65,9 @@ For the pose model, I made an A shape with both hands above my head for `Class 2
 
 The preview showed **100%** for the A shape and the raised hand in the frames below. While I moved, the Neutral prediction was sometimes less reliable. When I turned to a particular angle, I saw the Neutral score reach **100%**, as shown in the third screenshot. That made me want to test more viewing angles and short sequences of movement before relying on the prediction. The percentages are the model's confidence for the captured frames. Overall accuracy would require a separate evaluation.
 
-![Three aligned Teachable Machine pose previews: Class 2 (A shape), Class 3 (raised hand), and Neutral (turned partly away), each at 100% confidence in the captured frame](images/teachable-machine-pose-gallery.png)
+<p align="center">
+  <img src="images/teachable-machine-pose-gallery.png" width="78%" alt="Three aligned Teachable Machine pose previews: Class 2 (A shape), Class 3 (raised hand), and Neutral (turned partly away), each at 100% confidence in the captured frame">
+</p>
 
 *Left to right: A shape, raised hand, and Neutral at the observed angle.*
 
